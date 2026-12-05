@@ -4,7 +4,8 @@ Selenium powered Python script to automate searching the web for vulnerable appl
 ### ×Post's note
 
 Python Script refactored to Python3
-README.md not updated.
+README.md not updated. I may re-write the whole tool with `playwright` Py3 module and a little extra.
+Let's say I have some ideas for upgrades. 
 
 ---
 
